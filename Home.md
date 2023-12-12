@@ -10,3 +10,15 @@ AIIT　コラボレイティブ開発特論　Group4
 組み込みエンジニアのHosoです。<br>
 普段はC言語とVerilogを使って仕事しています。<br>
 GUIが大好きです。CUIは窮屈だなぁと思っています。<br>
+
+
+
+
+## Johndoe
+
+### Skill set
+
+- C/C++/JS/TS/C#/Java/ObjC/CSS/HTML/...
+- 3D app, VR, DeepLearning, Full stack web,...
+- Hobby: Anyway dev and dev.
+
