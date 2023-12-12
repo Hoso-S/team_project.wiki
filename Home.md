@@ -21,3 +21,9 @@ GUIが大好きです。CUIは窮屈だなぁと思っています。<br>
 - 3D app, VR, DeepLearning, Full stack web,...
 - Hobby: Anyway dev and dev.
 
+## a2335ty
+### しごと
+SESメインの企業のSI部門でWebアプリ開発
+###　すきるせっと
+- JS/TS(チョット)/C#(チョット）/Java（チョット）/CSS（チョット）/HTML（チョット）
+- Serverless architecture Web App with AWS
