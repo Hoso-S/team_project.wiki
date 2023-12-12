@@ -1,7 +1,4 @@
-Welcome to the team_project wiki!
-
-
-Introduction
+# Introduction
 
 
 test
