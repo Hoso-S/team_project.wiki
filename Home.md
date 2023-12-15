@@ -24,6 +24,6 @@ GUIが大好きです。CUIは窮屈だなぁと思っています。<br>
 ## Algernon
 ### しごと
 SESメインの企業のSI部門でWebアプリ開発
-###　すきるせっと
+### すきるせっと
 - JS/TS(チョット)/C#(チョット）/Java（チョット）/CSS（チョット）/HTML（チョット）
 - Serverless architecture Web App with AWS
