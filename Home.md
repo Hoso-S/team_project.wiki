@@ -3,11 +3,11 @@ AIIT　コラボレイティブ開発特論　Group4
 
 # メンバー紹介
 
-## a2307yo
+## Nyan-Cat
  駆け出しSIerです。フロントエンドは素人ですがよろしくお願いします。<br>
  英語が苦手なのでスペルミスがあれば指摘をお願いします。<br>
 
-## Hoso-S
+## Thin
 組み込みエンジニアのHosoです。<br>
 普段はC言語とVerilogを使って仕事しています。<br>
 GUIが大好きです。CUIは窮屈だなぁと思っています。<br>
@@ -21,7 +21,7 @@ GUIが大好きです。CUIは窮屈だなぁと思っています。<br>
 - 3D app, VR, DeepLearning, Full stack web,...
 - Hobby: Anyway dev and dev.
 
-## a2335ty
+## Algernon
 ### しごと
 SESメインの企業のSI部門でWebアプリ開発
 ###　すきるせっと
