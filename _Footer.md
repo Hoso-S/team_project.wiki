@@ -1,1 +1,1 @@
-コラボレイティブ開発特論　Group4
+CollaborativeDevelopment Group4
