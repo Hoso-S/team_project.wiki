@@ -1,13 +1,7 @@
 * Sprint0（環境構築作業）
   * 12/15
-    * 技術選定
-      * Frontend
-        * JavaScript
-        * React
-        * MUI
-      * Backend
-        * Python
-        * FastAPI
+    * 何を作るか
+      * [[02_想定成果物]]
     * 環境設定
       * HomeBrew(WSL+Ubuntu 22.0.4)
       * Node.js 16 >
