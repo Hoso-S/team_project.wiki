@@ -1,3 +1,4 @@
+## 全体レビュー
 * Sprint0（環境構築作業）
   * 12/15
     * 何を作るか
@@ -18,6 +19,6 @@
         * `ssh aki`
   * 12/22
     * Product Review 0
-      * チーム作業
-        * 振り返り（KPT）
-        * Sprint Planning
+## チーム作業
+### 振り返り（KPT）
+### Sprint Planning
