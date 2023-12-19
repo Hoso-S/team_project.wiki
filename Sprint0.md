@@ -33,4 +33,4 @@
       * 接続確認
         * `ssh aki`
   * 12/22
-    * Sprint Review
+    * Product Review 0
