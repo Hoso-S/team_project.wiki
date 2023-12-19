@@ -18,3 +18,6 @@
         * `ssh aki`
   * 12/22
     * Product Review 0
+    　　* チーム作業
+    　　　　* 振り返り（KPT）
+    　　　　* Sprint Planning
