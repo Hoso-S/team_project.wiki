@@ -18,7 +18,7 @@
       * `ssh aki`
   * VSCodeの拡張機能
     * 
-<img width="485" alt="image" src="https://github.com/Hoso-S/team_project/assets/136135232/bc3fa282-9967-49f5-9954-08b7961e2657">
+<img width="476" alt="image" src="https://github.com/Hoso-S/team_project/assets/136135232/8823afc4-9499-4e5c-831e-78b64a28be7b">
 
 * 12/22
   * Sprint Review
