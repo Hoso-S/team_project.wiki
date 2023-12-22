@@ -16,6 +16,10 @@
          IdentityFile ~/.ssh/your.pem`
     * 接続確認
       * `ssh aki`
+  * VSCodeの拡張機能
+    * 
+<img width="485" alt="image" src="https://github.com/Hoso-S/team_project/assets/136135232/bc3fa282-9967-49f5-9954-08b7961e2657">
+
 * 12/22
   * Sprint Review
 ## チーム作業
