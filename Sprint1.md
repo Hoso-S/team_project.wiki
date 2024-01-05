@@ -30,19 +30,19 @@
 # チーム作業
 ## 振り返り（KPT）
 * Keep
-  * study meet
+  * 勉強会
 * Problem
-  * github flow
-    * branch
-    * add staging env
+  * githubフロー
+    * branch運用ができていない
+    * devブランチを作成
   * うまくいかなかったところの理由がわかっていない
     * wiki
   * 進捗が共有できていない
   * 知見がWikiに溜まっていない
 * Try
   * github
-    * merge
-      * product owner
+    * プルリクをdevに発行する運用の徹底
+      * マージはJohndoe
 ## Sprint Planning
   * 画面遷移図（Thin）
     * issued
