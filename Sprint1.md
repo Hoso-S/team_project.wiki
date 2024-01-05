@@ -29,4 +29,24 @@
 
 # チーム作業
 ## 振り返り（KPT）
+* Keep
+  * study meet
+* Problem
+  * github flow
+    * branch
+    * add staging env
+  * うまくいかなかったところの理由がわかっていない
+    * wiki
+  * 進捗が共有できていない
+  * 知見がWikiに溜まっていない
+* Try
+  * github
+    * merge
+      * product owner
 ## Sprint Planning
+  * 画面遷移図（Thin）
+    * issued
+      * 1/9まで
+  * API開発（Thin&Nyan)
+    * ペアプロ
+  * 画面(Alg)
