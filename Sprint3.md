@@ -66,7 +66,3 @@
         * 土曜午前/日曜NG/月曜夜
     * Algernon
         * 土曜NG/日曜OK/月曜夜
-    * Thin
-        * 土曜NG/日曜OK/月曜夜
-    * NyanCat
-        * 土曜NG/日曜OK/月曜夜
