@@ -39,6 +39,9 @@
     * hoge
       * hoge
 ## Sprint Planning:10分
-  * 
-    * 
-      * 
+  * Backend
+    * hoge
+      * hoge
+  * Frontend
+    * hoge
+      * hoge
