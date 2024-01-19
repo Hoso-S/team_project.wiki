@@ -27,7 +27,7 @@
       * Front-Back疎通
 ## プロダクトのインクリメント（デモ）
 # チーム作業
-## 振り返り（KPT）
+## 振り返り（KPT）:5分
 * Keep
   * hoge
     * hoge
@@ -38,7 +38,7 @@
   * hoge
     * hoge
       * hoge
-## Sprint Planning
+## Sprint Planning:10分
   * 
     * 
       * 
