@@ -29,15 +29,15 @@
 # チーム作業
 ## 振り返り（KPT）
 * Keep
-  * 
-    * 
+  * hoge
+    * hoge
 * Problem
-  * 
-    * 
+  * hoge
+    * hoge
 * Try
-  * 
-    * 
-      * 
+  * hoge
+    * hoge
+      * hoge
 ## Sprint Planning
   * 
     * 
