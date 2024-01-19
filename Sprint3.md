@@ -29,19 +29,44 @@
 # チーム作業
 ## 振り返り（KPT）:5分
 * Keep
-  * hoge
-    * hoge
+  * Git
+    * devブランチはなくしてよかった
+  * コミュケーション
+    * Slackでの会話は引き続き行う
 * Problem
-  * hoge
-    * hoge
+  * コミュケーション
+    * 各自の状況が見えなかった
+    * Front-Backの連携でもっと密にコミュニケーション取るべきだった
+  * 成果物
+    * 最終成果物の調整がまだできていない
 * Try
-  * hoge
-    * hoge
-      * hoge
+  * コミュニケーション
+    * Front-Backの疎通はSlackだけでなく短い時間でもMeetする
+  * 成果物
+    * 最終成果物ベースで作業進捗を共有する
 ## Sprint Planning:10分
   * Backend
-    * hoge
-      * hoge
+    * データ登録スクリプト（本番/ローカルで同じデータを使う）
   * Frontend
-    * hoge
-      * hoge
+    * Drop
+      * 生徒/教員の登録/検索
+    * 必須機能
+      * 生徒
+        * 一覧
+      * 教員
+        * 一覧
+      * 科目
+        * 一覧
+        * 成績分布
+      * 受講
+        * 登録
+        * 一覧
+  * 空き時間
+    * John
+        * 土曜午前/日曜NG/月曜夜
+    * Algernon
+        * 土曜NG/日曜OK/月曜夜
+    * Thin
+        * 土曜NG/日曜OK/月曜夜
+    * NyanCat
+        * 土曜NG/日曜OK/月曜夜
